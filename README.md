@@ -1,5 +1,11 @@
 # stem-split
 
+> **Archived.** stem-split now lives on as `awb stem-split` in
+> [audio-workbench](https://github.com/mdbtq/audio-workbench), with its full
+> history and its release tags prefixed with the tool name (`stem-split-v…`). See
+> [docs/stem-split.md](https://github.com/mdbtq/audio-workbench/blob/main/docs/stem-split.md).
+> Uninstall this tool before installing audio-workbench: both install `stem-split`.
+
 Splits audio files into stems — vocals, drums, bass, guitar, piano and other —
 with neural source-separation models: a Mel-Band RoFormer for the vocals and
 [Demucs](https://pypi.org/project/demucs/) for the rest, each stem taken from
